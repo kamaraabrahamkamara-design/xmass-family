@@ -1,0 +1,3 @@
+# Family Live Christmas Party 2026 - Python Dependencies
+# This application uses only Python 3 built-in standard library modules
+# (csv, json, os, datetime). No external third-party packages are required.
