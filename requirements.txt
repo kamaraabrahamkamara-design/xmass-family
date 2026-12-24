@@ -1,6 +1,0 @@
-Package_or_Module,Version_Requirement,Type,Install_Required,Purpose
-Python,>=3.8,Runtime,Yes (Base Python),Core interpreter to run app.py
-csv,Built-in,Standard Library,No,Exporting payment records to CSV spreadsheet
-json,Built-in,Standard Library,No,Saving and loading xmas_party_records.json
-os,Built-in,Standard Library,No,Checking existing data files on disk
-datetime,Built-in,Standard Library,No,Timestamping payments and expenses
